@@ -1,0 +1,23 @@
+1. Subscription & Revenue Analysis:,
+? Monthly revenue based on different subscription plans.,
+,
+,
+Row Labels,Sum of Monthly_Price
+7.99," 2,580.77 "
+NOV, 982.77 
+DEC," 1,598.00 "
+11.99," 4,136.55 "
+NOV," 1,822.48 "
+DEC," 2,314.07 "
+15.99," 5,308.68 "
+NOV," 2,334.54 "
+DEC," 2,974.14 "
+Grand Total," 12,026.00 "
+,
+? Distribution of users across different price tiers.,
+,
+Row Labels,Count of User_Name
+7.99,323
+11.99,345
+15.99,332
+Grand Total,1000
